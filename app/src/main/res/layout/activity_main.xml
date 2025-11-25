@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <!-- TITLE -->
+        <TextView
+            android:id="@+id/titleText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Main Exchange Rates"
+            android:textSize="22sp"
+            android:padding="12dp"
+            android:background="?attr/colorPrimary"
+            android:textColor="@android:color/white" />
+
+        <!-- Last updated -->
+        <TextView
+            android:id="@+id/timestampView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Rates accurate as of: ..."
+            android:textSize="14sp"
+            android:textColor="#555"
+            android:layout_marginBottom="8dp" />
+
+        <!-- USD -->
+        <TextView
+            android:id="@+id/usdRate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="USD: "
+            android:textSize="20sp"
+            android:padding="10dp" />
+
+        <!-- EUR -->
+        <TextView
+            android:id="@+id/eurRate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="EUR:"
+            android:textSize="20sp"
+            android:padding="10dp" />
+
+        <!-- JPY -->
+        <TextView
+            android:id="@+id/jpyRate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="JPY:"
+            android:textSize="20sp"
+            android:padding="10dp" />
+
+        <!-- BUTTONS -->
+        <Button
+            android:id="@+id/viewListButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="View All Currencies"
+            android:layout_marginTop="16dp" />
+
+        <Button
+            android:id="@+id/startButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Press to get data"
+            android:textSize="18sp"
+            android:padding="12dp"
+            android:layout_marginTop="20dp" />
+
+        <!-- TOP 5 STRONGEST -->
+        <TextView
+            android:id="@+id/strongTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Top 5 strongest vs GBP"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="8dp" />
+
+        <LinearLayout
+            android:id="@+id/strongListLayout"
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <!-- TOP 5 WEAKEST -->
+        <TextView
+            android:id="@+id/weakTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Top 5 weakest vs GBP"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="8dp" />
+
+        <LinearLayout
+            android:id="@+id/weakListLayout"
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+    </LinearLayout>
+
+</ScrollView>
